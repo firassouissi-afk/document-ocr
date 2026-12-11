@@ -18,7 +18,7 @@ Python 3.10+, OpenCV, and pytesseract.
 python -m pip install -r requirements.txt
 ```
 
-Install the Tesseract OCR system executable separately and ensure `tesseract` is on `PATH`. On Windows, install the official UB Mannheim build.
+Install the Tesseract OCR system executable separately and ensure `tesseract` is on `PATH`. On Windows, use the [UB Mannheim installer](https://github.com/UB-Mannheim/tesseract/wiki).
 
 ## Usage
 
@@ -34,8 +34,10 @@ OpenCV converts the input to grayscale, applies Otsu thresholding, and corrects 
 ## Project structure
 
 ```text
-main.py
-tests/
+22-document-ocr/
+├── main.py
+└── tests/
+    └── test_ocr.py
 ```
 
 ## Running the tests
